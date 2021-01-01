@@ -9,3 +9,4 @@ This is mostly just to keep track of it for myself, because I can forget, and ha
 | `create password` | The guessing has begun! |
 | `crashed` | Someone crashed the server. Waiting for SysAdmin to click next round. |
 | `FINAL ROUND` | This is the FINAL ROUND. You may be cracking passwords or reading instructions. |
+| `GAME OVER` | The game has ended. We're just gonna show you the scores and a summmary of what happened. |
