@@ -10,3 +10,10 @@ This is mostly just to keep track of it for myself, because I can forget, and ha
 | `crashed` | Someone crashed the server. Waiting for SysAdmin to click next round. |
 | `FINAL ROUND` | This is the FINAL ROUND. You may be cracking passwords or reading instructions. |
 | `GAME OVER` | The game has ended. We're just gonna show you the scores and a summmary of what happened. |
+
+`attempt.result` =
+| VARIABLE | DESCRIPTION |
+| -- | -- |
+| `failed` | Your password attempt failed. It could be that it violated a rule, or it wasn't a match with the list, or someone else got to it first. |
+| `success` | Your password worked and you got points |
+| `crash` | This password crashed the server |
