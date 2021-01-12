@@ -1,6 +1,6 @@
 # The Premise
 
-**Invalid!** is a trivia game about making things difficult for other people. It can accept any number of players. But it's probably best with 4-10.
+**Invalid!** is a trivia game about making things difficult for other people. It can accept any number of players, but it's probably best with 4-10.
 
 ## How to Play
 
