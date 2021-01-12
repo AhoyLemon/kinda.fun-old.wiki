@@ -1,6 +1,6 @@
 # The Premise
 
-**The Rules Have Changed** is a trivia game about making things difficult for other people. It can accept any number of players. But it's probably best with 3-10.
+**Invalid!** is a trivia game about making things difficult for other people. It can accept any number of players. But it's probably best with 4-10.
 
 ## How to Play
 
@@ -22,7 +22,8 @@ If a player accidentally cracks their own password, they are punished.
 
 
 ## That's it!
-If you're looking for more information...
 
-Look over there for pages --->
+If you need more information...
+
+Look over there --->
 
