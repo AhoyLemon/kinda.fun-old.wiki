@@ -8,7 +8,7 @@ Each round will have one **SysAdmin**, and everyone else is an **employee**. The
 
 Each round, the SysAdmin will choose a **category** of acceptable passwords (for example: "Types of Cheese"). This will generate a list of acceptable passwords that can be used. The SysAdmin can *then* cut down that list by **adding rules** (for example "You can't use the letter R" or "Your password must be more than 6 letters"). Each rule will cost some amount of ƒ, which the SysAdmin can spend as they like.
 
-Once rules are set, the SysAdmin can then **create bugs** in the system. (For example: "PARMESAN"). If any player types in one of the bugs the SysAdmin set, the server crashes and the round is over. The first bug is free, each additional bug costs 1 ƒ.
+Once rules are set, the SysAdmin can then **create bugs** in the system. (For example: "PARMESAN"). If any player types in one of the bugs the SysAdmin set, _the server crashes and the round is over_. The first bug is free, each additional bug costs 1 ƒ.
 
 There are time limits for both the SysAdmin and the employees.
 
