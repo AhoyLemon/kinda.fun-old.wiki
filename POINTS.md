@@ -2,8 +2,8 @@
 |--|--|--|
 | Employee   | 100 | Password Entered Successfully |
 | Employee   | +20 | Bonus For Getting Password First<br/><sub>Only for games with 3+ players</sub> |
-| SysAdmin   | +1  | For Each Second Of Password Entry |
-| SysAdmin   | 3   | Employee Failed Password Attempt |
+| SysAdmin   | +3  | For Each Second Of Password Entry |
+| SysAdmin   | 0   | Employee Failed Password Attempt<br/><sub>Removed this to encourage more typing.</sub> |
 | SysAdmin   | 100 | Caused A System Crash |
 | Any Player | 40 | Cracked Another's Password |
 | Any Player | -40 | Password Was Cracked |
