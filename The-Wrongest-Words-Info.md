@@ -1,3 +1,5 @@
+## How Many Rounds?
+
 * 2 players = 6 rounds
 * 3 players = 6 rounds
 * 4 players = 8 rounds
