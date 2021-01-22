@@ -1,4 +1,4 @@
-## POINTS
+# POINTS
 | ROLE | POINTS | CAUSE |
 |--|--|--|
 | Employee   | 100 | Password Entered Successfully |
@@ -10,7 +10,7 @@
 | Any Player | -40 | Password Was Cracked |
 | Any Player | -50 | Cracked Your Own Password |
 
-## SysAdmin Powers
+# SysAdmin Powers
 
 | POWER | COST | EFFECT |
 |--|--|--|
@@ -31,7 +31,7 @@
 | Hint | ? | SysAdmin can see a partial list of valid passwords (maybe 5?), but now those passwords cannot be bugs |
 | Backwards | ? | Employees must enter in their password backwards |
 
-## How Many Rounds?
+# How Many Rounds?
 
 * 2 players = 6 rounds
 * 3 players = 6 rounds
