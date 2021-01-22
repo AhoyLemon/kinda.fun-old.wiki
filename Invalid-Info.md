@@ -1,5 +1,7 @@
 * [Points](#points)
 * [SysAdmin-Powers](#sysadmin-powers)
+* [Timers](#timers)
+* [How Many Rounds?](#how-many-rounds)
 
 # POINTS
 | ROLE | POINTS | CAUSE |
@@ -12,6 +14,10 @@
 | Any Player | 40 | Cracked Another's Password |
 | Any Player | -40 | Password Was Cracked |
 | Any Player | -50 | Cracked Your Own Password |
+
+
+***
+
 
 # SysAdmin Powers
 
@@ -33,6 +39,10 @@
 | Hint | ? | SysAdmin can see a partial list of valid passwords (maybe 5?), but now those passwords cannot be bugs |
 | Backwards | ? | Employees must enter in their password backwards |
 
+
+***
+
+
 # Timers
 | ROLE | SECONDS | FUNCTION |
 | -- | -- | -- |
@@ -41,6 +51,10 @@
 | Admin    | 90 | Time To Set Rules |
 | Everyone | 30 | Countdown To Final Round |
 | Everyone | 60 | Final Round Guessing |
+
+
+
+***
 
 
 # How Many Rounds?
@@ -52,3 +66,4 @@
 * 6 players = 6 rounds
 * 7 players = 7 rounds
 * etc
+
