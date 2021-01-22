@@ -1,3 +1,6 @@
+* [Points](#points)
+* [SysAdmin-Powers](#sysadmin-powers)
+
 # POINTS
 | ROLE | POINTS | CAUSE |
 |--|--|--|
@@ -23,13 +26,22 @@
 | Limit Vowels  | 1ƒ  | Maximum Vowel use is enforced (average vowel count + 1) |
 | Ban A Combo  | 1ƒ  | Employees cannot use two letters of the SysAdmin's choosing in the password. |
 
-
 ### Potential/hypothetical Additions
 (these may be added in the future. Maybe.)
 | POWER | COST | EFFECT |
 |--|--|--|
 | Hint | ? | SysAdmin can see a partial list of valid passwords (maybe 5?), but now those passwords cannot be bugs |
 | Backwards | ? | Employees must enter in their password backwards |
+
+# Timers
+| ROLE | SECONDS | FUNCTION |
+| -- | -- | -- |
+| Employee | 50 | Time To Guess |
+| Employee | 20 | Time To Guess After 1 Employee Success |
+| Admin    | 90 | Time To Set Rules |
+| Everyone | 30 | Countdown To Final Round |
+| Everyone | 60 | Final Round Guessing |
+
 
 # How Many Rounds?
 
