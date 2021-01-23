@@ -1,5 +1,5 @@
 * [How Many Rounds?](#how-many-rounds)
-# [Timers](#timers)
+* [Timers](#timers)
 
 # How Many Rounds?
 | PLAYERS | ROUNDS |
