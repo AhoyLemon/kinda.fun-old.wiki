@@ -1,1 +1,4 @@
-Welcome to the kindafun wiki!
+Look to the right -->
+
+There's some guides for both games.
+
