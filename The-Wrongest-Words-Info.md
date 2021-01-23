@@ -1,3 +1,5 @@
+This is some specific minutua to the operation for Invalid. For the overview, go to the overview page.
+
 * [How Many Rounds?](#how-many-rounds)
 * [Timers](#timers)
 
