@@ -21,7 +21,7 @@ Generated during the Game Over Screen on Comparatively Famous, these were provid
 - [Ironicus](https://twitter.com/Gen_Ironicus)
 - [John Toast](https://twitter.com/FrenchToastOne)
 - [Shell Game](https://thefmin.us/shell-game)
-- [Christina Aldan](https://twitter.com/luckygirliegirl)
+- [Luckygirliegirl](https://twitter.com/luckygirliegirl)
 - Lucia
 - [Sauce](https://thefpl.us/meet/sauce)
 - [Jimmyfranks](https://thefpl.us/meet/jimmyfranks)
