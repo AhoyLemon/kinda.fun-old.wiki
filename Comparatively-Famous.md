@@ -10,7 +10,7 @@ Each round, you'll be provided with three celebrities in the left column. Your j
 
 After verifying your results, you'll be shown two celebrity prices. You must guess on that missing celebrity price, knowing that each on is in order.
 
-For example, if the most expensive celebrity is $300, and the least expensive is $100, and you have to guess the middle. You know your guess should be between $101 and 299.
+For example, if the most expensive celebrity is $300, and the least expensive is $100, and you have to guess the middle. You know your guess should be between $101 and $299.
 
 ## The Final Round
 
