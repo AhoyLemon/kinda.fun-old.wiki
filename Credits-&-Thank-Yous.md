@@ -2,7 +2,7 @@
 Created a whole bunch of password categories for Invalid
 
 ## [Boots Raingear](https://thefpl.us/meet/boots-raingear)
-Wrote Lobby & Cracking Music for Invalid
+Composed the lobby & crackking music for Invalid
 
 ## [Bunnybread](https://thefpl.us/meet/bunnybread)
 Provided a bunch of lies for The Wrongest Words
