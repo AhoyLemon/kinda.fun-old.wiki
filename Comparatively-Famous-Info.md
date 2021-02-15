@@ -1,4 +1,4 @@
-This is some specific minutua to the operation for Invalid. For the overview, go to the overview page.
+This is some specific minutua for Comparatively Famous.
 
 * [Points](#points)
 * [Other Variables](#other-variables)
