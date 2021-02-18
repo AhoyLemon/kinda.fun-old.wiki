@@ -24,6 +24,8 @@ Generated during the Game Over Screen on Comparatively Famous, these were provid
 - Lucia
 - [Sauce](https://thefpl.us/meet/sauce)
 - [Jimmyfranks](https://thefpl.us/meet/jimmyfranks)
+- [Alexandra White](https://heyawhite.com)
+- [Cheapskate](https://thefpl.us/meet/cheapskate)
 
 ## Useful Resources
 ### [Unsplash](https://unsplash.com)
