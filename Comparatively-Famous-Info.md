@@ -17,6 +17,6 @@ This is some specific minutua for Comparatively Famous.
 | VARIABLE | DESCRIPTION |
 |--|--|
 | 4 | Maximum Number Of Rounds (Before The Final Round) |
-| `(totalCost / 2.5)` | Pasha's Budget |
+| 40% | Pasha's Budget<br/><sub>Pasha will give you 40% of the cost for all celebrities available</sub> |
 | $1000 | Pasha's Maximum Budget |
 
