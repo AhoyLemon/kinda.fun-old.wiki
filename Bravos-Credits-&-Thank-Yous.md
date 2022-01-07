@@ -26,6 +26,7 @@ Generated during the Game Over Screen on Comparatively Famous, these were provid
 - [Jimmyfranks](https://thefpl.us/meet/jimmyfranks)
 - [Alexandra White](https://heyawhite.com)
 - [Cheapskate](https://thefpl.us/meet/cheapskate)
+- [Bunnybread](https://voicefromhale.com)
 
 ## Useful Resources
 ### [Unsplash](https://unsplash.com)
